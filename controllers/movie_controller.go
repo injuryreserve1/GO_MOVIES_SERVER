@@ -15,9 +15,9 @@ import (
 	"github.com/joho/godotenv"
 	"github.com/tmc/langchaingo/llms/openai"
 
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/database"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/models"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/utils"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/database"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/models"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/utils"
 
 	"go.mongodb.org/mongo-driver/v2/bson"
 	"go.mongodb.org/mongo-driver/v2/mongo"

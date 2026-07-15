@@ -2,8 +2,8 @@ package routes
 
 import (
 	"github.com/gin-gonic/gin"
-	controller "github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/controllers"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/middleware"
+	controller "github.com/injuryreserve1/GO_MOVIES_SERVER/controllers"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/middleware"
 )
 
 func SetupProtectedRoutes(router *gin.Engine) {

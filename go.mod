@@ -1,4 +1,4 @@
-module github.com/injuryreserve1/fullstackMovies/Server/MoviesServer
+module github.com/injuryreserve1/GO_MOVIES_SERVER
 
 go 1.25.0
 

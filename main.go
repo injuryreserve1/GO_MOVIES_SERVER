@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/gin-gonic/gin"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/routes"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/routes"
 )
 
 func main() {

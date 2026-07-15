@@ -9,7 +9,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 	jwt "github.com/golang-jwt/jwt/v5"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/database"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/database"
 	"go.mongodb.org/mongo-driver/v2/bson"
 	"go.mongodb.org/mongo-driver/v2/mongo"
 )

@@ -4,7 +4,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/utils"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/utils"
 )
 
 func AuthMiddleware() gin.HandlerFunc {

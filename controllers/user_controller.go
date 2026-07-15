@@ -11,9 +11,9 @@ import (
 	"go.mongodb.org/mongo-driver/v2/mongo"
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/database"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/models"
-	"github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/utils"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/database"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/models"
+	"github.com/injuryreserve1/GO_MOVIES_SERVER/utils"
 )
 
 var userCollection *mongo.Collection = database.OpenCollection("users")

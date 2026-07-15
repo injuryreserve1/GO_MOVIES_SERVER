@@ -2,7 +2,7 @@ package routes
 
 import (
 	"github.com/gin-gonic/gin"
-	controller "github.com/injuryreserve1/fullstackMovies/Server/MoviesServer/controllers"
+	controller "github.com/injuryreserve1/GO_MOVIES_SERVER/controllers"
 )
 
 func SetupUnprotectedRoutes(router *gin.Engine) {
